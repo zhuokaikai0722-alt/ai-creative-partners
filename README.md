@@ -1,66 +1,70 @@
-# 🚀 AI 創意合夥人團隊 - 專為 Claude 設計
+# 🚀 AI 創意合夥人團隊：您的專屬內容創作加速器
 
-## 告別內容創作焦慮，專注於您的創意！
+[![AI Creative Partners Logo](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/logo.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners)
 
-您是否為內容發想、文案撰寫、數據分析或法律風險而煩惱？**AI 創意合夥人團隊** 是一套專為自媒體創作者、品牌經營者量身打造的 Claude Skill 技能包，旨在成為您最可靠的內容創作後盾，讓您輕鬆駕馭 AI 的力量，將更多精力投入到真正的創意發想中。
+厭倦了單打獨鬥的內容創作？想像一下，您擁有一個由 13 位專業 AI 夥伴組成的夢幻團隊，隨時為您提供策略、文案、設計、數據分析，甚至法律諮詢！
 
-我們將複雜的創作流程模組化，透過各具專長的 AI 夥伴，為您提供從策略規劃、內容生成到風險把關的一站式解決方案。
+**AI 創意合夥人團隊** 專為自媒體創作者與品牌經營者打造，將複雜的內容生產流程模組化，讓您只需一個指令，就能啟動整個團隊，高效產出高品質內容，將寶貴精力投入到真正的創意發想中。
 
----
+--- 
 
-## ✨ 核心特色
+## ✨ 核心優勢
 
-*   **智慧協作**：13 位專業 AI 夥伴，涵蓋策略、內容、視覺、行銷、數據與風險管理。
-*   **高效省時**：自動化繁瑣任務，加速內容產出，讓您告別加班。
-*   **精準決策**：數據洞察與 A/B 測試框架，幫助您做出更明智的內容決策。
-*   **風險把關**：安全守衛為您的內容提供初步法律風險評估，安心創作。
-*   **高度客製化**：所有 Skill 均可依您的個人風格、平台偏好與品牌調性進行微調。
+*   **全方位支援**：從策略規劃到內容執行，再到數據分析與風險管理，一應俱全。
+*   **高效自動化**：一個指令，多個 AI 夥伴協同作業，大幅縮短內容產製時間。
+*   **高度客製化**：每個 AI 夥伴都能依您的品牌風格、語氣、平台偏好進行微調。
+*   **Canva & MCP 整合**：無縫串接您的 Canva、Google Drive、Notion 等工具，實現真正的自動化工作流。
 
----
+--- 
 
-## 📥 如何開始？
+## 🛠️ 快速啟動您的 AI 團隊
 
-只需簡單幾步，即可將 AI 創意合夥人團隊導入您的 Claude 環境：
+想要立即擁有這套強大的 AI 創意合夥人團隊嗎？
 
-1.  **下載技能包**：
-    *   **AI 創意合夥人團隊技能包 (.zip)**：[點此下載](https://github.com/zhuokaikai0722-alt/ai-creative-partners/raw/main/AI_Creative_Partners_Skills_Package.zip)
+1.  **[📥 快速安裝指南 (SETUP.md)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/SETUP.md)**：
+    依照這份簡潔的指南，四步即可將技能包導入您的 Claude 環境。
 
-2.  **下載安裝指南**：
-    *   **快速啟動指南 (.pdf)**：[點此下載](https://github.com/zhuokaikai0722-alt/ai-creative-partners/raw/main/AI_Creative_Partners_Installation_Guide_Final.pdf)
+2.  **[📖 完整安裝說明書 (INSTALLATION_GUIDE.md)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/docs/INSTALLATION_GUIDE.md)**：
+    深入了解每個 AI 夥伴的核心職責、客製化技巧，以及如何與 MCP 工具無縫協作。
 
-3.  **依照指南安裝**：請詳細閱讀 PDF 安裝指南，它將帶您一步步將技能包導入 Claude。
+3.  **[📦 直接下載技能包 ZIP](https://github.com/zhuokaikai0722-alt/ai-creative-partners/raw/main/AI_Creative_Partners_Skills_Package.zip)**：
+    包含所有 AI 夥伴的 `SKILL.md` 檔案，解壓縮後即可上傳至 Claude。
 
----
+--- 
 
 ## 🤝 認識您的 AI 創意合夥人團隊
 
-以下是我們團隊中的核心成員，每一位都身懷絕技，隨時準備為您服務：
+您的 AI 創意合夥人團隊由 13 位專業夥伴組成，由「創意總指揮」領導，分工明確，協同作戰。點擊下方圖片，了解每個夥伴的強大能力！
 
-| 角色名稱 (代號)        | 核心職責                                     |
-| :--------------------- | :------------------------------------------- |
-| **👑 創意總指揮** (Creative Maestro) | 團隊大腦，統籌全局戰略與創意方向。           |
-| **策略羅盤** (Strategy Compass) | 精準解析需求，制定內容策略與方向。           |
-| **內容引擎** (Content Engine)   | 將策略轉化為具體企劃，提供靈感與結構。       |
-| **文案魔法師** (Copy Magician) | 撰寫吸睛、有力的文案與腳本。                 |
-| **視覺導演** (Visual Director) | 提供影片視覺指導，規劃分鏡與畫面。           |
-| **行銷畫師** (Marketing Artist) | 製作吸睛的視覺素材與設計。                   |
-| **品牌建築師** (Brand Architect) | 建立並維護品牌識別與一致性。                 |
-| **社群推手** (Community Catalyst) | 管理社群媒體，提升粉絲互動與表現。           |
-| **專案總監** (Project Orchestrator) | 統籌內容製作流程，確保高效交付。             |
-| **數據洞察者** (Insight Analyst) | 解讀社群數據，提供優化建議，精準成長。       |
-| **安全守衛** (Safety Guard)     | 評估內容法律風險與合規性。                   |
-| **實驗建築師** (Experiment Architect) | 設計 A/B 測試，優化內容元素。                |
+### 核心領導
 
----
+[![創意總指揮](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/creative-maestro.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/creative-maestro/SKILL.md)
 
-## ✍️ 客製化您的 AI 創意合夥人團隊
+### 策略與管理
 
-AI 創意合夥人團隊的設計理念是「靈活與可塑」。您可以根據自己的需求，輕鬆客製化每個 AI 夥伴的行為模式。詳細客製化方法請參考 [快速啟動指南 (.pdf)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/raw/main/AI_Creative_Partners_Installation_Guide_Final.pdf)。
+[![策略羅盤](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/strategy-compass.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/strategy-compass/SKILL.md)
+[![專案總監](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/project-orchestrator.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/project-orchestrator/SKILL.md)
+[![安全守衛](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/safety-guard.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/safety-guard/SKILL.md)
 
----
+### 內容創作
 
-## 💖 感謝您的使用
+[![內容引擎](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/content-engine.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/content-engine/SKILL.md)
+[![文案魔法師](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/copy-magician.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/copy-magician/SKILL.md)
+[![視覺導演](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/visual-director.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/visual-director/SKILL.md)
+[![行銷畫師](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/marketing-artist.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/marketing-artist/SKILL.md)
 
-我們衷心感謝您選擇 AI 創意合夥人團隊。我們將持續努力，為您帶來更多創新與實用的功能。祝您創作愉快，事業蒸蒸日上！
+### 品牌與成長
 
-**AI 創意合夥人團隊 敬上**
+[![品牌建築師](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/brand-architect.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/brand-architect/SKILL.md)
+[![社群推手](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/community-catalyst.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/community-catalyst/SKILL.md)
+[![數據洞察者](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/insight-analyst.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/insight-analyst/SKILL.md)
+[![實驗建築師](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/experiment-architect.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/experiment-architect/SKILL.md)
+[![趨勢雷達](https://raw.githubusercontent.com/zhuokaikai0722-alt/ai-creative-partners/main/assets/roles/trend-radar.png)](https://github.com/zhuokaikai0722-alt/ai-creative-partners/blob/main/agents/trend-radar/SKILL.md)
+
+--- 
+
+## ❓ 遇到問題？
+
+如果您在安裝或使用過程中遇到任何問題，歡迎在 [GitHub Issues](https://github.com/zhuokaikai0722-alt/ai-creative-partners/issues) 提交您的問題，我們將盡力協助您。
+
+**AI 創意合夥人團隊 | 祝您創作愉快，事業蒸蒸日上！**
